@@ -1,0 +1,2 @@
+# Exclude the third-party PrimeReact theme from GitHub language statistics
+car-rental-management/src/Style/customized/theme.css linguist-vendored

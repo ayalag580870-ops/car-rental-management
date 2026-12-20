@@ -1,0 +1,75 @@
+.button {
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.950em;
+  background-color: #066858;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background-color: #55cec0;
+  transform: translateY(-2px);
+}
+
+.button:focus {
+  outline: none;
+}
+
+.header-section {
+  position: relative;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.header-section h1 {
+  margin: 2%;
+  color: #066858;
+  font-size: 2.5rem;
+}
+
+.header-section .button {
+  position: absolute;
+  right: 20px;
+  top: 0;
+  margin-top: 1%;
+  margin-right: 2%;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.p-float-label {
+  position: relative;
+}
+
+.p-float-label input {
+  width: 150px;
+}
+
+.tbl-container {
+  max-width: 80%;
+  margin: 40px auto;
+  direction: rtl;
+}
+
+.custom-table {
+  width: 100%;
+  border: white solid 0.2rem;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgb(134, 234, 221);
+}
+
+.custom-table .p-datatable-thead > tr > th,
+.custom-table .p-datatable-tbody > tr > td {
+  text-align: right;
+  padding: 10px;
+}
+

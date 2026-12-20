@@ -1,0 +1,157 @@
+.home-container {
+    position: relative;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* שכבת כהות עדינה יותר */
+.home-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); /* 45% כהות */
+    z-index: 1;
+}
+
+/* כל התוכן מעל שכבת הכהות */
+.home-container > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* עיצוב הכותרת */
+.title-box {
+    background-color: #066858; /* צבע teal */
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    color: white;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+/* עיצוב תוכן הכותרת */
+.title {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: white;
+    border: solid 1px rgba(176, 246, 220, 0.3);
+    padding: 12px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* עיצוב פרסומות */
+.promo-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.right-align {
+    text-align: center;
+    direction: rtl;
+    background-color: rgba(176, 246, 220, 0.3); /* רקע שקוף */
+    padding: 25px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* כותרת פרסומת */
+.p-card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #033a31;
+}
+
+/* כותרת משנה בפרסומת */
+.p-card-subtitle {
+    font-size: 1.2rem;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+/* עיצוב הפרטים בפרסומות */
+.p-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+/* עיצוב קרוסלה - ללא רקע ובלי כפתורים */
+.p-carousel-item {
+    background: none; /* הסרת הרקע */
+    display: flex;
+    justify-content: center;
+}
+
+/* הסרת כפתורים להחלפת תמונות */
+.p-carousel .p-carousel-prev, .p-carousel .p-carousel-next {
+    display: none;
+}
+
+/* עיצוב התמונה בכרוסלה */
+.car-item img {
+    max-width: 60%; /* תמונה קטנה יותר */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* הצללה עדינה */
+}
+
+.car-item h3 {
+    margin-top: 10px;
+    color: #066858;
+    font-size: 1.2rem;
+}
+
+/* עיצוב כפתור ההתחברות */
+.sign-in-btn {
+    margin-top: 30px;
+}
+
+/* הצללה בצבע teal */
+.teal-shadow {
+    box-shadow: 20px 20px 20px #066858;
+}
+
+/* עיצוב ריבוע פרסומת עם כותרת */
+.advertisement-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30rem;
+    background-color: rgba(176, 246, 220, 0.3); /* רקע שקוף כמו הריבועים האחרים */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 30px;
+}
+
+.advertisement-header {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #033a31;
+    margin-bottom: 15px;
+}
+
+.advertisement-content {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.image {
+    background: transparent; /* אם יש רקע צבעוני, יש להמיר אותו לשקוף */
+}

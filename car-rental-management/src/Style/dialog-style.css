@@ -1,0 +1,174 @@
+
+.p-dialog-content {
+    text-align: center;
+    overflow-y: auto;
+    max-height: 90vh;
+    padding: 1rem;
+}
+
+.p-float-label label {
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+.p-float-label input,
+.p-float-label .p-inputtext,
+.p-float-label .p-inputnumber,
+.p-float-label .p-dropdown {
+    text-align: center;
+    width: 100%;
+}
+
+.p-dialog .p-dialog-title {
+    text-align: center;
+    color: #066858;
+    font-weight: bold;
+}
+
+.password-input {
+    position: relative;
+    width: 100%;
+}
+
+.password-input .p-password-input {
+    width: 100%;
+    padding-right: 2.5rem; /* Add padding to the right to make space for the toggle button */
+}
+
+.password-input .p-password-toggle-icon {
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.p-button {
+    background-color: #066858;
+    border-color: #066858;
+    color: white;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.p-button:hover {
+    background-color: #055a4f;
+    border-color: #055a4f;
+}
+
+.p-button[disabled] {
+    background-color: #cccccc;
+    border-color: #cccccc;
+    color: #666666;
+}
+
+.p-tooltip .p-tooltip-text {
+    background-color: #066858;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+a {
+    color: #066858;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #055a4f;
+    text-decoration: underline;
+}
+
+.close-button {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    background-color: #066858;
+    border: none;
+    color: white;
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+    padding: 0;
+}
+
+.close-button:hover {
+    background-color: #055a4f;
+}
+
+.radio-group {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    margin: 0.5rem 0;
+}
+
+.radio-option label {
+    margin-left: 0.5rem;
+}
+
+.p-radiobutton .p-radiobutton-box {
+    border-color: #066858;
+    background-color: #066858;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.p-radiobutton .p-radiobutton-box:hover {
+    border-color: #055a4f;
+    background-color: #055a4f;
+}
+
+.p-radiobutton .p-radiobutton-box.p-highlight {
+    border-color: #055a4f;
+    background-color: #055a4f;
+}
+
+::placeholder {
+    color: red;
+}
+
+.p-dropdown .p-dropdown-label::placeholder {
+    color: red;
+}
+
+.p-dropdown {
+    background-color: white;
+    min-height: 2.5rem;
+}
+
+.p-dropdown .p-dropdown-item {
+    background-color: white;
+    border-color: #cccccc;
+}
+
+.p-dropdown .p-dropdown-item:hover {
+    background-color: #e0e0e0;
+    border-color: #cccccc;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item {
+    background-color: white;
+    border-color: #cccccc;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item:hover {
+    background-color: #8ceceb;
+    border-color: #cccccc;
+}

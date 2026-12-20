@@ -1,0 +1,83 @@
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b5a4d; /* Teal */
+    padding: 12px 0;
+    box-shadow: 0 4px 10px #066858; /* צל עדין יותר */
+    /* border-radius: 0 0 10px 10px; */
+    /* עיגול בפינות התחתונות */
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    margin-right: 25px; /* מרחק קטן מצד שמאל */
+}
+
+.user-info i {
+    color: white;
+    font-size: 1em;
+}
+
+.user-name {
+    color: white;
+    margin-left: 0.5em;
+    margin-right:4rem ;
+}
+
+.sign-in {
+    margin-left: 25px; /* מרחק קטן מצד ימין */
+}
+
+.sign-in i {
+    color: white;
+    font-size: 1em;
+    /* font-weight: bold; */
+}
+
+.nav-items {
+    display: flex;
+    align-items: center;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* רווח בין האייקון לטקסט */
+    color: white;
+    font-size: 17px;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-item:hover {
+    background-color: #2b9771; /* Teal בהיר */
+    transform: translateY(-2px);
+}
+
+.active {
+    border-bottom: 3px solid #ffffff;
+    font-weight: bold;
+}
+
+.nav-item:focus {
+    outline: none;
+}
+
+
+.nav-logo {
+
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.nav-logo img {
+    width: 50px;  /* גודל הלוגו */
+    height: auto;
+    border-radius: 50%; /* עיגול הלוגו */
+}

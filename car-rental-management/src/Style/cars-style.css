@@ -1,0 +1,213 @@
+/* 
+
+.allCards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+
+    width: 100%;
+    max-width: 350px;
+    min-height: 500px;
+    background-color: rgb(176, 246, 220);
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: solid 0.2rem;
+    margin: 2rem;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 3px solid #066858;
+}
+
+.card-body {
+    padding: 0.2rem;
+    text-align: center;
+}
+ */
+.allCards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 100%;
+    max-width: 300px;
+    /* רוחב קטן יותר */
+    min-height: 450px;
+    /* גובה קטן יותר */
+    background-color: rgb(176, 246, 220);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: solid 0.2rem;
+    margin: 1.5rem;
+    box-shadow: 3px 4px 7px rgba(0, 255, 255, 0.5);
+    /* צל בצבע טיל */
+    /* box-shadow: 3px 4px 7px #066858; */
+
+
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 3px solid #066858;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card-body h2,
+.card-body h3,
+.card-body h4,
+.card-body p {
+    margin: 0.6rem 0;
+}
+
+hr {
+    color: #066858;
+}
+
+
+
+
+.manager {
+    display: flex;
+    justify-content: center; /* Center the filter dropdown and clear button */
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.manager .button {
+    margin: 0 10px; /* Add margin between the buttons */
+}
+
+/* Align the "Add Car" button on the right */
+.manager .add-car-button {
+    margin-right: 10px;
+}
+
+/* Align the other two buttons (Drive Types and Models) on the left */
+.manager .left-buttons {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+.manager .filter-dropdown {
+    margin: 0 10px; /* Adjust margin as needed */
+}
+
+/* Add the dropdown and clear filter button in the center */
+.manager .center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+
+}
+
+.p-tooltip {
+    /* background-color: rgba(0, 0, 0, 0.8); */
+    /* צבע רקע כהה יותר */
+    color: #fff;
+    /* צבע טקסט לבן */
+    border-radius: 8px;
+    /* פינות מעוגלות */
+    padding: 8px;
+    /* ריווח פנימי */
+    font-size: 0.600em;
+    /* גודל גופן קטן יותר */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    /* צל עדין */
+}
+
+.button {
+    border-radius: 8px;
+    /* פינות מעוגלות */
+    padding: 6px 12px;
+    /* ריווח פנימי קטן יותר */
+    font-size: 0.950em;
+    /* גודל גופן קטן יותר */
+    background-color: #066858;
+    /* צבע רקע */
+    color: white;
+    /* צבע טקסט */
+    border: none;
+    /* ללא גבול */
+    cursor: pointer;
+    /* סמן עכבר */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    /* מעבר חלק */
+}
+
+.button:hover {
+    background-color: #55cec0;
+    /* צבע כהה יותר של teal */
+    transform: translateY(-2px);
+    /* תזוזה קלה למעלה בעת ריחוף */
+}
+
+.button:focus {
+    outline: none;
+    /* ללא קו מתאר בעת פוקוס */
+}
+
+.button i {
+    margin-right: 8px;
+    /* רווח בין האייקון לטקסט */
+}
+
+.inline-fields {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+}
+
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* גובה מלא של העמוד */
+}
+
+.button .custom-icon {
+    margin-right: 8px;
+    /* רווח של 8 פיקסלים בין האייקון לטקסט */
+}
